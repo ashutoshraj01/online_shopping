@@ -91,7 +91,7 @@ include("functions/functions.php");
                                      if(isset($_GET['pro_id']))
                                      {    
 
-                                     	$product_id=$_GET['pro_id'];
+                                     	$product_id=(int)$_GET['pro_id'];
                                           $get_pro="select * from products where  product_id=$product_id";
 
                                       $run_pro=mysqli_query($con,$get_pro);
